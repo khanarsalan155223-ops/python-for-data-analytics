@@ -1,0 +1,338 @@
+# asdsnhvh
+from turtle import lt
+
+
+a = 5
+print("Hello world!")
+
+
+
+#Arthmatic operation
+#add
+a = 10
+b =20
+c = a+b
+print(c)
+
+
+#sub
+a = 10
+b =7
+print(a-b)
+
+
+#multiply
+a = 2
+b =10
+print(a*b)
+
+
+
+#divide 
+a = 10
+b= 2
+print(a/b)
+
+
+#Modulus
+a = 10
+b= 2
+print(a%b)
+
+
+#exponent
+a = 5
+print(a**3)
+
+
+a = 5
+print(a*a*a)
+
+
+#Relational operartor
+
+#comparison operator
+a = 10
+b = 10
+print(a==b)
+
+
+#Not equal to
+a = 10
+b =10
+print(a!=b)
+
+
+# #greater than
+a = 10
+b =12
+print(a>b)
+
+
+# #less than 
+a = 12
+b = 10
+print(a<b)
+
+
+#greater than equal 
+age = 18
+print(age>=18)
+
+
+
+#less than equal to
+b = 13
+print(b<=13)
+
+
+
+#Assignment Operator
+
+a = 10
+a = a+5
+a+=5
+print(a)
+
+
+
+a = 2
+a -=1
+print(a)
+
+
+v = 10
+v*=2
+print(v)
+
+
+#Data-Type is a process which tell us which type of data a particular variable holds
+#int -- it stores numerical value
+#string(str)--- it holds textual data ''
+#float -- itstores deciamal value
+#boolean(bool) :- it holds true/false
+
+a = 10
+print(type(a))
+
+name = 'Kevin'
+print(type(name))
+
+
+c = 13.56
+print(type(c))
+
+d = True
+print(type(d))
+
+
+num = '10'
+print(type(num))
+
+
+
+
+a = 10
+b = 12
+
+a,b = b,a
+print(a)
+print(b)
+
+
+
+
+a = 'wasiq '
+print(len(a))
+
+
+b = '1011'
+print(len(b))
+
+
+
+a = 'wasiq'
+print(a.capitalize())
+print(a.upper())
+
+
+a = 'wasiq'
+print(a)
+b='umair'
+print(b)
+
+#list is an process which stores multiple items in single variable, it allow duplicate values, it's mutable(Changeble)
+
+#index is an numerical location of an items present in a list
+a = ['wasiq','umair','abdul','',12,90.87,True,'wasiq']
+a[0]='Faheem' #here we update list
+a.append('sahil')  #here we add by value
+a.insert(0,'malik') #here we add by index
+a.remove('sahil')
+a.pop(1)
+print(a)
+
+
+
+# tuple stores multiple item in single variable,it's indexed,it allows duplicate, it's ordered
+#its im mutable or we can say un changeble
+tp = (12,45,'wasiq','Umair','Khan')
+# tp[0]='Mike'
+print(tp)
+
+
+
+# #set stores multiple item in single variable, it's un-ordered, it's unindexd,it doesnt allow duplicate value, sometimes its mutable and sometimes it's not
+st = {'wasiq','Hanan',32,90}
+st.add('Khan')
+st.remove('wasiq')
+print(st)
+
+
+
+
+#dictionary stores multiple item in single variable, it stores data in key-value pairs
+#it only allow value duplication, but not key
+
+dt ={
+    "name":'wasiq',
+    "roll-no":21,
+    'adress':190001,
+    'pin-code':190001,
+    "roll-no": 24
+}
+dt['name']='sahil' #here we update
+dt['class'] = '10th' #here we add
+del dt['roll-no'] #here we delte
+print(dt)
+
+
+
+# print(lt[2:10])
+# print(lt[1:])
+# print(lt[:9])
+# print(lt[-2])
+# print(lt[:-1])
+
+# print(lt[::-1])
+
+# print(lt[0:10:2])
+
+# print(lt[:-1])
+
+# print(lt[::-2])
+
+
+# print(lt[2:3])
+
+# print(lt[::-2])
+
+
+
+lt =['wasiq','umair','abdul',12,90.87,True,'wasiq',23,'Khan','Gazal']
+print(lt[0:10:3])
+print(lt[-2])
+print(lt[::2])
+print(lt[1:])
+print(lt[:-1])
+print(lt[::-2])
+
+
+
+lt = [['wasiq',12,56,90],[True,'Khan',12,90]]
+lt.append('Sahil')
+lt[1].insert(2,'Mosin')
+lt[0].append('Umair')
+print(lt)
+print(lt[1][1])
+lt[0][0]='hasik'
+lt.append('Mosin')
+lt[0].append('Musaib')
+lt[1].insert(0,'Sheikh')
+lt[0].remove('hasik')
+lt[1].pop(2)
+print(lt)
+
+
+
+
+lt=['wasiq',34,90,True,'Gazala','Abdul']
+lt[0]='hasik'
+lt.append('saba') #by value
+lt.insert(0,'ikhlas') #by index
+lt.remove('hasik')
+lt.pop(1)
+print(lt)
+
+#tuple stores multiple item in single variable, it's ordered, it's indexed, it's im mutable
+tp = ('wasiq',34,90,True,'Gazala','Abdul')
+# tp[0]='musaib'
+print(tp[0])
+
+
+#set stores multiple item into single variable, it's un orderd, it's un indexed, it doesnt allow duplicate value
+st = {'wasiq',34,90,True,'Gazala','Abdul','wasiq'}
+st.add('hanan')
+st.remove('wasiq')
+print(st)
+
+
+dt={
+    
+    "name":"wasiq",
+    "roll-no":21,
+    "pin-code":190001,
+    "fname":'wasiq'
+}
+
+dt['name']='basim'
+dt['Age'] = 19
+del dt['fname']
+print(dt)
+# slicing
+lt = ['arsalan','khan','class',45,98,78]
+print([0])
+print(lt[1:5])
+print(lt[1:])
+print(lt[ : :-1])
+print(lt[: : -2])
+# nested
+lt = [['arsalan','bca','python'],['soft','ware','operating',98,82],'artificial']
+lt[0][2]='oper'
+lt[0].append ('artificial')
+lt[0].insert(1,'java')
+del lt[0][1]
+print(lt)
+# slicing in nested list
+lt = [ [[ 'arsalan','qayoom','khan'],[ 'data',12,13]] ,[ ['revo',  23,  45],[ 42,'comp','sri'] ] ,[[34,98,85],[ 'operating','system','kernel']]             ]
+print(lt[0][1][2])
+print(lt[0])
+print(lt[1][1][0])
+print(lt[2][1][1])
+print(lt[1])
+print(lt[1][1][1])
+print(lt[2])
+print(lt[2])
+print(lt[2][0][1])
+print(lt[2][1][1])
+# add,remove,update
+lt = [ [[ 'arsalan','qayoom','khan'],[ 'data',12,13]] ,[ ['revo',  23,  45],[ 42,'comp','sri'] ] ,[[34,98,85],[ 'operating','system','kernel']]             ]
+lt[0][1][0]='output'
+lt[1][1].append('keyboard')
+lt[1][0].insert(1,'cpu')
+del lt[0][1]
+lt[1][1].pop(2)
+lt[1][0].remove(23)
+print(lt)
+# nested dictionary
+dt = {
+    1:{"name":"arsalan","age":29,"adress":"manzgam"},
+    2:{"name":"saba","age":20,"adress":"kupwara"},
+    3:{"name":"junaid","age":16,"adress":"tarathpora"},
+
+}
+dt [1]["name"]="python"
+dt [4] = {"name":"zubair","age":22,"adress":"hundwara"},
+del dt[1]["name"]
+
+print(dt)
